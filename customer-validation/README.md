@@ -24,7 +24,7 @@ A portfolio-wide, evidence-led operating system for testing startup ideas and im
 See `portfolio-registry.md` for current venture hypotheses and customer segments. Treat these as starting context, not verified market facts.
 
 ## Files
-- `.agents/skills/customer-validation/SKILL.md` — core agent skill.
+- `../.agents/skills/customer-validation/SKILL.md` — core agent skill (root-level skill discovery path).
 - `references/experiment-playbook.md` — experiment selection, metrics and decision rules.
 - `templates/validation-brief.md` — one-page experiment brief.
 - `templates/interview-guide.md` — non-leading discovery interview.
